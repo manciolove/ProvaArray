@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ProvaArray": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
